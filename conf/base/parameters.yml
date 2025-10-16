@@ -1,0 +1,21 @@
+# Paramètres du projet
+
+# Chemin de base du projet
+base_location: "."
+
+# Paramètres pour le nettoyage des données
+data_processing:
+  numeric_columns:
+    - humidity
+    - windspeed
+  target_column: temperature
+
+# Paramètres pour l'entraînement du modèle
+model_training:
+  features:
+    - humidity
+    - windspeed
+  target: temperature
+  test_size: 0.2
+  random_state: 42
+

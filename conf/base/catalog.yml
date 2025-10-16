@@ -1,0 +1,22 @@
+# Catalogue de données pour le projet Kedro Weather
+
+# Données brutes
+weather_data_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/weather_data.csv
+
+# Données nettoyées
+donnees_nettoyees:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/donnees_nettoyees.csv
+
+# Modèle entraîné
+trained_model:
+  type: pickle.PickleDataset
+  filepath: data/04_models/modele.pkl
+
+# Métriques du modèle
+metrics:
+  type: pickle.PickleDataset
+  filepath: data/04_models/metrics.pkl
+
